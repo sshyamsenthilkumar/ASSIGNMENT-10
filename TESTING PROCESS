@@ -1,0 +1,36 @@
+              TESTING PROCESS :
+
+->  sample RTM document for E-commerce / Banking application;
+    
+   	     * Requirement ID.	
+ 	       * Requirement Description.
+    	   * Requirement Type.	
+         * Test Case ID.
+         * Test Case Description.	 
+         * Test Results.
+         * Issues.
+
+->  Entry criteria needed to start Testing;
+
+         * To define clear criteria for entering and exiting each test phase.
+         * Build is deployed and unit testing is complete.
+         * Required tools and access are provided.
+
+->  deliverables you provide to stake holder;
+ 
+         * Test deliverables are the documents, test plan, test case, test data, 
+  test execution report, defect reports,  such as the test summary report, which 
+  are shared with stakeholders.
+
+->  Factors to Confirm System Testing is Complete;
+
+         * All planned test cases executed.
+         * all critical defects are fixed and verified.
+         * defect rate is acceptable.
+         * test coverage archived.
+         * regression testing completed.
+
+->  Test Execution Report – Entry or Exit Criteria;
+
+         * To define clear criteria for entering and exiting each test phase .
+         * results (pass/fail, defects) .
